@@ -15,43 +15,42 @@
 <body>
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
 <div class="container-fluid px-4">
-
     <a class="navbar-brand d-flex align-items-center" href="index.html">
-    <img src="image/logo.png" width="80" class="me-2">
+        <img src="image/logo.png" class="logo-navbar me-2" alt="Logo">
     </a>
     <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
-    <span class="navbar-toggler-icon"></span>
+        <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="menu">
-    <ul class="navbar-nav ms-auto">
-        <li><a class="nav-link" href="info.html">Definicion</a></li>
-        <li><a class="nav-link" href="riesgos.html">Riesgos</a></li>
-        <li><a class="nav-link" href="proteccion.html">Protección</a></li>
-        <li><a class="nav-link" href="contacto.html">Contacto</a></li>
-    </ul>
+        <ul class="navbar-nav ms-auto">
+            <li><a class="nav-link" href="info.html">Definicion</a></li>
+            <li><a class="nav-link" href="riesgos.html">Riesgos</a></li>
+            <li><a class="nav-link" href="proteccion.html">Protección</a></li>
+            <li><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
     </div>
 </div>
 </nav>
-<div class="container py-5">
-<div class="text-center mb-5">
-    <h1 class="titulo">Protege tu Huella Digital</h1>
-    <p class="subtitulo">Cuida lo que compartes hoy para proteger tu futuro</p>
-    <p class="frase">"Tu seguridad digital comienza con tus decisiones."</p>
-    </div>
-    <div class="row align-items-center section-box">
 
-    <!-- IMAGEN -->
-    <div class="container py-3">
-    <div class="row align-items-center">
-        <div class="col-md-5 text-center">
-            <img src="image/prevencion.jpg" class="img-fluid img-seccion mb-3">
-            <img src="image/cel.jpg" class="img-fluid img-seccion">
+<!-- CONTENIDO PRINCIPAL -->
+<main class="flex-grow-1">
+<div class="container py-5">
+    <div class="text-center mb-5">
+        <h1 class="titulo">Protege tu Huella Digital</h1>
+        <p class="subtitulo">Cuida lo que compartes hoy para proteger tu futuro</p>
+        <p class="frase">"Tu seguridad digital comienza con tus decisiones."</p>
+    </div>
+
+    <div class="row section-box align-items-center">
+        <!-- IMAGENES -->
+        <div class="col-md-5 text-center mb-4 mb-md-0">
+            <img src="image/prevencion.jpg" class="img-fluid img-seccion proteccion-img mb-3" alt="Prevención">
+            <img src="image/cel.jpg" class="img-fluid img-seccion proteccion-img" alt="Celular">
         </div>
 
-        <!-- CONTENIDO (DERECHA) -->
+        <!-- TEXTO / TARJETA -->
         <div class="col-md-7">
             <div class="card p-4 shadow-lg">
-
                 <ol class="custom-list">
                     <li>
                         <h5>Configurar la privacidad</h5>
@@ -86,14 +85,17 @@
                         <p>Elimina publicaciones que puedan afectarte.</p>
                     </li>
                 </ol>
-
             </div>
         </div>
-
     </div>
 </div>
+</main>
 
-</div>
+<!-- FOOTER -->
+<footer class="text-center bg-dark text-white p-3">
+© 2026 Digital Fingerprint
+</footer>
+
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

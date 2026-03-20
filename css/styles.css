@@ -1,5 +1,31 @@
+html{
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
 body {
     background: linear-gradient(to right, #ffcc00, #ff6600);
+    font-family: 'Iosevka Charon', monospace;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1; 
+}
+
+footer {
+    flex-shrink: 0;
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
 }
 
 h1 {
@@ -17,17 +43,28 @@ h5 {
 }
 
 .nav-link {
-    font-size: 22px;
+    font-size: 20px;
     font-family: 'Iosevka Charon', monospace;
 }
 
 .navbar-nav .nav-link:hover {
     color: #ffcc00 !important;
 }
+
+.logo-navbar {
+    max-width: 80px; /* Desktop */
+    height: auto;
+    transition: 0.3s;
+}
+
 .hero {
-    height: 100vh;
     display: flex;
     align-items: center;
+    justify-content: center; 
+    flex-direction: column; 
+    height: 100vh;
+    text-align: center;
+    flex: 1;
 }
 
 .hero img {
@@ -36,12 +73,14 @@ h5 {
     animation: float 3s ease-in-out infinite;
 }
 
-.img-fluid {
-    margin-top: 20px;
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
 }
 
 .img-seccion {
-    max-width: 450px;
+    max-width: 350px;
     border-radius: 15px;
     transition: 0.3s;
 }
@@ -50,16 +89,46 @@ h5 {
     transform: scale(1.05);
 }
 
+.perfil-img,
+.celular-img,
+.riesgo-img,
+.proteccion-img{
+    max-width: 400px; /* Desktop */
+    height: auto;
+    margin-bottom: 15px;
+    display: block;
+    margin: 0 auto;
+}
+
+.riesgos-img {
+    max-width: 400px; /* Desktop */
+    height: auto;
+    margin-bottom: 15px;
+    display: block;
+    margin: 0 auto;
+}
+
+.contacto-img {
+    height: auto;
+    margin-bottom: 15px;
+    display: block;
+    margin: 0 auto;
+    animation: float 3s ease-in-out infinite;
+}
+
+.escaneo-img{
+    height: auto;
+    margin-bottom: 15px;
+    display: block;
+    margin: 0 auto;
+}
+
 .section-box {
     padding: 30px;
     border-radius: 20px;
     backdrop-filter: blur(10px);
-    margin-top: -40px; 
-}
-
-.contact-img {
-    max-width: 250px;
-    animation: float 3s ease-in-out infinite;
+    margin-top: -40px;
+    max-width: 100%;
 }
 
 .card {
@@ -103,22 +172,20 @@ h5 {
     transform: scale(1.05);
 }
 
-.info {
+.info,
+.texto1,
+.info-list,
+.custom-list {
     font-size: 20px;
-    font-family: 'Iosevka Charon', monospace;
 }
 
 .texto1 {
     line-height: 1.8;
-    font-size: 20px;
-    font-family: 'Iosevka Charon', monospace;
 }
 
 .info-list {
     margin-top: 5px;
     line-height: 1.8;
-    font-size: 20px;
-    font-family: 'Iosevka Charon', monospace;
 }
 
 .info-list li {
@@ -130,25 +197,12 @@ h5 {
     list-style: none;
     padding-left: 0;
     margin-top: 20px;
-    font-size: 20px;
-    font-family: 'Iosevka Charon', monospace;
 }
 
 .custom-list li {
     margin-bottom: 25px;
     padding-left: 50px;
     position: relative;
-}
-
-.custom-list h5 {
-    color: #ff9900;
-    font-weight: bold;
-    margin-bottom: 5px;
-}
-
-.custom-list p {
-    margin: 5px 0 0;
-    font-size: 18px;
 }
 
 .custom-list li::before {
@@ -168,13 +222,23 @@ h5 {
     justify-content: center;
 }
 
+.custom-list h5 {
+    color: #ff9900;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.custom-list p {
+    margin: 5px 0 0;
+    font-size: 18px;
+}
+
 .custom-list li:hover {
     transform: translateX(10px);
     transition: 0.3s;
 }
-
 .titulo {
-    font-size: 50px;
+    font-size: 40px;
     font-weight: bold;
     background: linear-gradient(to right, #ffcc00, #ff6600);
     -webkit-background-clip: text;
@@ -193,7 +257,16 @@ h5 {
     font-weight: bold;
     font-family: 'Lilita One', serif;
 }
-/* ====== ANIMACIONES ====== */
+
+.frase {
+    text-align: center;
+    font-style: italic;
+    color: #666;
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-family: 'Lilita One', serif;
+}
+
 @keyframes float {
     0% {
         transform: translateY(0px);
@@ -206,11 +279,104 @@ h5 {
     }
 }
 
-.frase {
+@media (max-width: 768px) {
+
+    .logo-navbar {
+        max-width: 60px;
+    }
+
+    .nav-link {
+    font-size: 16px;
+    font-family: 'Iosevka Charon', monospace;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .titulo {
+        font-size: 30px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+        padding: 20px;
+    }
+
+    .hero img {
+        max-width: 250px;
+        margin-top: 20px;
+    }
+
+    .img-seccion,
+    .perfil-img,
+    .riesgo-img,
+    .proteccion-img,
+    .escaneo-img {
+        max-width: 280px;
+        margin-bottom: 15px;
+        margin-top: -50px;
+    }
+    .celular-img{
+        max-width: 280px;
+        margin-bottom: 15px;
+        margin-top: -85px;
+    }
+    .contacto-img {
+    height: auto;
+    animation: float 3s ease-in-out infinite;
+    }
+
+    .riesgos-img {
+        max-width: 280px;
+        margin-bottom: 15px;
+        margin-top: 20px;
+    }
+
+    .contacto-img{
+        max-width: 280px;
+        margin-bottom: 15px;
+        margin-top: -30px;
+    }
+    
+    .section-box {
+        padding: 20px;
+        margin-top: 0;
+    }
+
+    .custom-btn {
+        width: 100%;
+        font-size: 18px;
+    }
+
+    .info,
+    .texto1,
+    .info-list,
+    .custom-list,
+    .card p,
+    .card h2 {
+        font-size: 16px;
+    }
+
+    .card {
+        margin-bottom: 20px;
+    }
+
+    iframe {
+        height: 300px; 
+    }
+
+    main {
+    flex: 1; 
+}
+
+footer {
+    flex-shrink: 0;
+    background: #111;
+    color: white;
     text-align: center;
-    font-style: italic;
-    color: #666;
-    font-size: 20px;
-    margin-bottom: 20px;
-    font-family: 'Lilita One', serif;
+    padding: 15px;
+}
 }
