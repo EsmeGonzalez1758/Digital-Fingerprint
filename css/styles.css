@@ -92,7 +92,8 @@ img {
 .perfil-img,
 .celular-img,
 .riesgo-img,
-.proteccion-img{
+.proteccion-img
+.cel-img{
     max-width: 400px; /* Desktop */
     height: auto;
     margin-bottom: 15px;
@@ -313,16 +314,29 @@ img {
     .img-seccion,
     .perfil-img,
     .riesgo-img,
-    .proteccion-img,
     .escaneo-img {
         max-width: 280px;
         margin-bottom: 15px;
         margin-top: -50px;
+        margin: 0 auto;
     }
     .celular-img{
         max-width: 280px;
         margin-bottom: 15px;
         margin-top: -85px;
+    }
+
+    .proteccion-img{
+        max-width: 250px;
+        margin-bottom: 15px;
+        margin: 0 auto;
+        margin-top: -50px;
+    }
+
+    .cel-img{
+        max-width: 290px;
+        margin-bottom: 15px;
+        margin: 0 auto;
     }
     .contacto-img {
     height: auto;
