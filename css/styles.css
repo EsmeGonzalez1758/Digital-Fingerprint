@@ -312,13 +312,17 @@ img {
     }
 
     .img-seccion,
-    .perfil-img,
     .riesgo-img,
     .escaneo-img {
         max-width: 280px;
         margin-bottom: 15px;
         margin-top: -50px;
         margin: 0 auto;
+    }
+    .perfil-img{
+        max-width: 280px;
+        margin-bottom: 15px;
+        margin-top: -60px;
     }
     .celular-img{
         max-width: 280px;
